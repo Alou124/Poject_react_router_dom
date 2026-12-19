@@ -1,0 +1,8 @@
+from node:22-alpine
+Workdir /app
+copy ..
+run npm install
+run npm install tailwindcss @tailwindcss/vite
+run npm run build
+expose 80
+cmd ["npm","run","dev"]
